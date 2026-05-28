@@ -1,43 +1,34 @@
 {
-  "name": "personal-portfolio",
-  "version": "1.0.0",
-  "main": "index.html",
+  "name": "app",
+  "version": "0.1.0",
+  "private": true,
   "scripts": {
-    "postcss:watch": "postcss styles/style.css --dir styles/dist/ --watch",
-    "purgecss": "purgecss --css styles/style.css --content ./**/*.html --output styles/dist/"
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint"
   },
-  "repository": {
-    "type": "git",
-    "url": "git+https://github.com/Cloudyaa/Cloudyaa.github.io.git"
-  },
-  "author": "Klaudia Olczyk",
-  "license": "ISC",
-  "bugs": {
-    "url": "https://github.com/Cloudyaa/Cloudyaa.github.io/issues"
-  },
-  "homepage": "https://github.com/Cloudyaa/Cloudyaa.github.io#readme",
-  "description": "",
   "dependencies": {
-
-    "bootstrap-icons": "^1.8.3",
-    "normalize.css": "^8.0.1",
-    "scss": "^0.2.4"
+    "next": "16.2.6",
+    "react": "19.2.4",
+    "react-dom": "19.2.4"
   },
   "devDependencies": {
-    "bootstrap": "^5.2.0-beta1",
-    "@fullhuman/postcss-purgecss": "^5.0.0",
-    "postcss": "^8.4.19",
-    "postcss-cli": "^10.0.0",
-    "postcss-import": "^15.0.0",
-    "@babel/core": "^7.18.6",
-    "@babel/eslint-parser": "^7.18.2",
-    "eslint": "^8.19.0",
-    "eslint-config-airbnb": "^19.0.4",
-    "eslint-config-airbnb-base": "^15.0.0",
-    "eslint-plugin-import": "^2.25.2",
-    "eslint-plugin-jsx-a11y": "^6.5.1",
-    "eslint-plugin-react": "^7.28.0",
-    "eslint-plugin-react-hooks": "^4.3.0",
-    "standardx": "^7.0.0"
-  }
+    "@tailwindcss/postcss": "^4",
+    "@types/node": "^20",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "eslint": "^9",
+    "eslint-config-next": "16.2.6",
+    "tailwindcss": "^4",
+    "typescript": "^5"
+  },
+  "ignoreScripts": [
+    "sharp",
+    "unrs-resolver"
+  ],
+  "trustedDependencies": [
+    "sharp",
+    "unrs-resolver"
+  ]
 }
